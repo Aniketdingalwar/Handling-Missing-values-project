@@ -1,0 +1,2 @@
+# Handling-Missing-values-project
+This project focuses on detecting and handling missing values in datasets using Pandas and NumPy. It covers common techniques such as removing rows/columns, filling missing data with mean, median, or mode, and applying forward fill, backward fill, and interpolation. Visualizations are also included to understand missing data patterns. The project helps improve data quality and prepares datasets for further analysis or machine learning. It is a practical guide for students and beginners in data preprocessing.
